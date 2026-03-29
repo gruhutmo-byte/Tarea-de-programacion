@@ -14,7 +14,6 @@ body {
     overflow-x: hidden;
 }
 
-/* --- NAVEGACIÓN --- */
 .navbar {
     display: flex;
     justify-content: space-between;
@@ -51,7 +50,6 @@ body {
     font-size: 14px;
 }
 
-/* --- HERO --- */
 .hero-section {
     position: relative;
     min-height: 600px;
@@ -97,7 +95,6 @@ body {
     display: inline-block;
 }
 
-/* --- SECCIONES ABOUT Y EVENTS (TÍTULOS) --- */
 .section-title {
     text-align: center;
     font-size: 2.5rem;
@@ -121,7 +118,6 @@ body {
     font-weight: 500;
 }
 
-/* --- VIDEO --- */
 .video-container {
     padding: 20px 8%;
     display: flex;
@@ -163,7 +159,6 @@ body {
     margin-left: 5px;
 }
 
-/* --- GRID DE IMÁGENES --- */
 .events-section {
     padding: 40px 8%;
 }
@@ -189,7 +184,6 @@ body {
     border-radius: 10px;
 }
 
-/* --- FORMULARIO SEND YOUR DETAILS --- */
 .details-form-section {
     background-color: white;
     padding: 60px 8%;
@@ -233,7 +227,6 @@ body {
     cursor: pointer;
 }
 
-/* --- FOOTER --- */
 .footer-green-section {
     background-color: var(--bright-green);
     color: white;
