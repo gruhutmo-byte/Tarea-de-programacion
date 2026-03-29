@@ -1,0 +1,265 @@
+:root {
+    --primary-green: #1a4a1a;
+    --bright-green: #1a8f1a;
+    --accent-gold: #d1941f; 
+    --wine-red: #4a1a1a; 
+    --white: #ffffff;
+    --grey-input: #cccccc;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* --- NAVEGACIÓN --- */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 8%;
+    background: var(--white);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+}
+
+.logo-img {
+    height: 50px; 
+    width: auto;
+}
+
+.nav-menu {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+.nav-menu a {
+    text-decoration: none;
+    color: #333;
+    font-weight: 500;
+    font-size: 14px;
+}
+
+.btn-cta-nav {
+    background-color: var(--wine-red);
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 50px;
+    font-size: 14px;
+}
+
+/* --- HERO --- */
+.hero-section {
+    position: relative;
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.hero-bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: right;
+    z-index: 1;
+    filter: brightness(0.7);
+}
+
+.hero-content {
+    position: relative;
+    z-index: 2;
+    padding-left: 8%;
+    color: white;
+    max-width: 600px;
+}
+
+.hero-content h1 {
+    font-size: 5.5rem; 
+    margin: 10px 0 40px 0;
+    line-height: 0.9;
+    font-weight: 900;
+}
+
+.btn-main {
+    background-color: var(--accent-gold) !important;
+    color: white !important;
+    padding: 15px 35px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 50px;
+    display: inline-block;
+}
+
+/* --- SECCIONES ABOUT Y EVENTS (TÍTULOS) --- */
+.section-title {
+    text-align: center;
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-top: 60px;
+}
+
+.section-title span {
+    color: var(--bright-green);
+}
+
+.about-section {
+    text-align: center;
+    padding: 40px 15%;
+}
+
+.about-text {
+    font-size: 1.2rem;
+    color: #333;
+    line-height: 1.6;
+    font-weight: 500;
+}
+
+/* --- VIDEO --- */
+.video-container {
+    padding: 20px 8%;
+    display: flex;
+    justify-content: center;
+}
+
+.video-placeholder {
+    position: relative;
+    width: 100%;
+    max-width: 1000px;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.video-placeholder img {
+    width: 100%;
+    display: block;
+    filter: brightness(0.6);
+}
+
+.play-button {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: white;
+    width: 80px; height: 80px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.play-icon {
+    width: 0; height: 0;
+    border-top: 15px solid transparent;
+    border-bottom: 15px solid transparent;
+    border-left: 25px solid #333;
+    margin-left: 5px;
+}
+
+/* --- GRID DE IMÁGENES --- */
+.events-section {
+    padding: 40px 8%;
+}
+
+.main-event-banner {
+    width: 100%;
+    margin: 30px 0;
+}
+
+.main-event-banner img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.events-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.event-card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+/* --- FORMULARIO SEND YOUR DETAILS --- */
+.details-form-section {
+    background-color: white;
+    padding: 60px 8%;
+}
+
+.form-container {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.form-title {
+    font-weight: 900;
+    font-size: 1.1rem;
+    color: #333;
+}
+
+.details-form {
+    display: flex;
+    flex-grow: 1;
+    gap: 15px;
+}
+
+.input-field {
+    background-color: var(--grey-input);
+    border: none;
+    padding: 15px;
+    flex-grow: 1;
+}
+
+.btn-submit {
+    background-color: var(--bright-green);
+    color: white;
+    border: none;
+    padding: 10px 50px;
+    font-size: 2rem;
+    font-weight: 900;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* --- FOOTER --- */
+.footer-green-section {
+    background-color: var(--bright-green);
+    color: white;
+    padding: 50px 10%;
+}
+
+.footer-content {
+    display: flex;
+    justify-content: space-around;
+}
+
+.footer-black-section {
+    background-color: black;
+    color: white;
+    text-align: center;
+    padding: 40px 0;
+}
+
+.social-icons span {
+    color: var(--accent-gold);
+    font-size: 1.5rem;
+    margin: 0 10px;
+}
+
+.copyright {
+    font-weight: bold;
+    font-size: 1.2rem;
+    margin-top: 10px;
+}
